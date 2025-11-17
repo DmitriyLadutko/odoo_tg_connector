@@ -1,0 +1,20 @@
+<odoo>
+    <record id="view_res_config_settings_gpt" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.gpt</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='performance']" position="after">
+                <div class="tg_api_key" data-string="TG Settings" string="TG Settings">
+                    <h2>TG</h2>
+                    <div class="row mt16 o_settings_container">
+                        <div class="col-12 col-lg-6">
+                            <field name="telegram_bot_token" password="True"/>
+                            <p class="help">Input TG API Key</p>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
